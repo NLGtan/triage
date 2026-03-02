@@ -1,0 +1,47 @@
+name: email_notifier
+description: Work Email Notifier App
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^2.24.2
+  firebase_messaging: ^14.7.10
+  flutter_local_notifications: ^18.0.0
+
+  # HTTP
+  http: ^1.2.0
+
+  # Storage (save notification history)
+  shared_preferences: ^2.2.2
+
+  # UI
+  cupertino_icons: ^1.0.2
+  timeago: ^3.6.0
+  flutter_slidable: ^3.0.1
+  google_fonts: ^6.1.0
+  flutter_dotenv: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - .env
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/app_icon_white_bg.png"
+  min_sdk_android: 21
